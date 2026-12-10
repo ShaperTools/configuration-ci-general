@@ -28,7 +28,7 @@
   "dependencies": {},
   "devDependencies": {
     "@eric.dahlseng/linter-configuration": "^0.3.0",
-    "standard-version": "^4.4.0"
+    "standard-version": "^9.5.0"
   },
   "standard-version": {
     "skip": {
